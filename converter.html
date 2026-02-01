@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Media Studio Converter</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="conver.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Media Studio</h1>
+    <p class="subtitle">Video • Audio • Image Converter</p>
+
+    <div class="card">
+      <input type="file" id="fileInput" />
+
+      <select id="formatSelect">
+        <option value="">Select output format</option>
+        <optgroup label="Video">
+          <option value="mp4">MP4</option>
+          <option value="webm">WEBM</option>
+          <option value="MOV">MOV</option>
+        </optgroup>
+        <optgroup label="Audio">
+          <option value="mp3">MP3</option>
+          <option value="wav">WAV</option>
+        </optgroup>
+        <optgroup label="Image">
+          <option value="png">PNG</option>
+          <option value="jpg">JPG</option>
+        </optgroup>
+      </select>
+
+      <button id="convertBtn">Convert</button>
+
+      <div class="progress-wrapper">
+        <div id="progressBar"></div>
+      </div>
+
+      <div id="status"></div>
+      <a id="downloadLink" hidden>Download</a>
+    </div>
+  </div>
+
+  <!-- FFmpeg -->
+  <script type="module" src="converter.js"></script>
+  <script src="converter.js"></script>
+</body>
+</html>
